@@ -1,0 +1,22 @@
+# Core ML / DL
+torch>=1.12.0
+torchvision
+transformers>=4.30.0
+datasets
+tokenizers
+accelerate>=0.26.0
+
+# Evaluation
+evaluate
+seqeval
+scikit-learn
+pandas
+
+# OCR / Image Processing
+pytesseract
+easyocr
+opencv-python
+Pillow
+
+# UI
+streamlit
